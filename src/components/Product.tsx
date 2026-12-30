@@ -22,7 +22,7 @@ export default function Product() {
       <div className="section-heading">
         <div>
           <p className="eyebrow"><span /> The collection</p>
-          <h2>Explore the <em>collection.</em></h2>
+          <h2>Explore the <em>collection</em></h2>
         </div>
         <p>12 looks, from classic leather shoes to modern streetwear and athletic silhouettes.</p>
       </div>

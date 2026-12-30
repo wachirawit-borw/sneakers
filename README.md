@@ -20,9 +20,13 @@ npm run build
 
 Next.js จะ export เว็บสถิติเข้าโฟลเดอร์ `out/` ที่สามารถ deploy ได้โดยไม่ต้องเชื่อม Database หรือ API
 
+หลังแก้ไข `src/` หรือ `public/` ทุกครั้ง ต้องรัน `npm run build` ใหม่ก่อน deploy โฟลเดอร์ `out/` ทั้งชุด ห้ามนำไฟล์ CSS หรือ HTML จาก Build คนละรุ่นมาผสมกัน และหากปรับรูปหรือวิดีโอ ให้แก้ใน `public/` ไม่ใช่ใน `out/` เพราะ Build ครั้งถัดไปจะสร้าง `out/` ใหม่
+
+ทดสอบผล Build ในเครื่องได้ด้วย `npx serve out` (หรือเปิดด้วย static HTTP server อื่นจากโฟลเดอร์ out)
+
 ## โครงสร้าง
 
-- `src/app/page.tsx` — Hero, Collection, Features, Why ZURFRK, About, Style notes, FAQ, Footer
+- `src/app/page.tsx` — Hero, Collection, Features, Why, About, Style notes, FAQ, Footer
 - `src/app/globals.css` — โทนสีม่วง, responsive, animation และ CSS coverflow
 - `src/components/Product.tsx` — รูปและข้อมูลแกลเลอรีรองเท้า 12 ภาพในเครื่อง
 - `src/components/Carousel.tsx` — CSS coverflow แบบกึ่งสามมิติและปุ่มควบคุม เล่นอัตโนมัติทุก 3 วินาทีเมื่อมองเห็น ปัดบนมือถือ หรือกดลูกศรบนคีย์บอร์ด

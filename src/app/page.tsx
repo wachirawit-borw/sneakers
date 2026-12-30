@@ -24,7 +24,7 @@ export default function Home() {
         <section id="home" className="hero" aria-labelledby="hero-title">
           <HeroMedia />
           <div className="hero-copy">
-            <h1 id="hero-title"><span>Step into</span><em>Style.</em></h1>
+            <h1 id="hero-title"><span>Step into</span><em>Style</em></h1>
             <p className="hero-tagline">Walk with ZURFRK</p>
           </div>
         </section>
@@ -33,7 +33,7 @@ export default function Home() {
           <HeroMedia variant="design" />
           <div className="section-shell features-content">
             <p className="eyebrow"><span /> Designed around movement</p>
-            <h2 id="features-title">Premium <em>features.</em></h2>
+            <h2 id="features-title">Premium <em>features</em></h2>
             <p className="features-intro">A footwear concept that brings comfort, construction and modern design together.</p>
             <div className="feature-grid">
               {features.map(feature => <article className="feature-card" key={feature.title}><h3>{feature.title}</h3><p>{feature.text}</p></article>)}
@@ -46,8 +46,8 @@ export default function Home() {
               <img src="/picture/whychoose-image.webp" alt="A footwear store with different shoes arranged on display" width="1080" height="1620" loading="lazy" decoding="async" />
             </div>
             <div className="why-content">
-              <p className="eyebrow"><span /> Why ZURFRK</p>
-              <h2>Confidence in<br /> every <em>step.</em></h2>
+              <p className="eyebrow"><span /> Why</p>
+              <h2>Confidence in<br /> every <em>step</em></h2>
               <p className="section-intro">Good footwear is more than an accessory. It is a foundation for the way you dress, move and express yourself.</p>
               <dl className="value-list">
                 <div><dt>Timeless versatility</dt><dd>Balance classic elegance and contemporary style, whether dressing for work, downtime or an evening out.</dd></div>
@@ -61,14 +61,14 @@ export default function Home() {
           <div className="section-shell about-inner">
             <div className="about-copy">
               <p className="eyebrow"><span /> About ZURFRK</p>
-              <h2>A journey to the<br /> perfect <em>pair.</em></h2>
+              <h2>A journey to the<br /> perfect <em>pair</em></h2>
               <p>The idea behind ZURFRK began with a simple search: footwear elegant enough for the working week, comfortable enough for the weekend, and personal enough to reflect its wearer.</p>
               <p>Instead of choosing between refinement and ease, the brand concept explores how both can coexist. The collection brings together leather traditions, street culture and modern silhouettes through a shared attention to detail.</p>
               <div className="mission">Our vision: to make the everyday journey feel a little more confident, considered and effortless.</div>
             </div>
             <div className="about-image-wrap">
               <img src="/picture/about-image.webp" alt="Creative discussion and design planning around a table" width="1080" height="720" loading="lazy" decoding="async" />
-              <div className="about-image-caption">Crafted with a purpose.</div>
+              <div className="about-image-caption">Crafted with a purpose</div>
             </div>
           </div>
           <div className="section-shell about-values">
@@ -82,7 +82,7 @@ export default function Home() {
             <div className="style-visual"><img src="/picture/subscribe.webp" alt="A collection of colourful classic loafers" width="1080" height="720" loading="lazy" decoding="async" /></div>
             <div>
               <p className="eyebrow"><span /> Style notes</p>
-              <h2>Make it <em>your own.</em></h2>
+              <h2>Make it <em>your own</em></h2>
               <p className="section-intro">Build a footwear rotation around three essentials: a versatile everyday sneaker, a refined option for smarter outfits, and a statement pair when you want to stand out.</p>
               <a className="text-link" href="#collection">Explore the lookbook <span aria-hidden="true">→</span></a>
             </div>
@@ -91,7 +91,7 @@ export default function Home() {
         <section id="faq" className="faq section-shell">
           <div>
             <p className="eyebrow"><span /> Helpful information</p>
-            <h2>Good to <em>know.</em></h2>
+            <h2>Good to <em>know</em></h2>
             <p className="section-intro">A few essentials about footwear, care and this concept website.</p>
           </div>
           <div className="faq-list">
@@ -101,8 +101,8 @@ export default function Home() {
       </main>
       <footer className="footer">
         <div className="section-shell footer-inner">
-          <div><a href="#home" className="brand"><span className="brand-mark" aria-hidden="true">Z</span><span>ZURFRK<span className="wordmark-dot">.</span></span></a><p>Footwear concept showcase · Not an active store.</p></div>
-          <nav aria-label="Footer navigation"><a href="#collection">Collection</a><a href="#features">Features</a><a href="#why">Why ZURFRK</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+          <div><a href="#home" className="brand"><span className="brand-mark" aria-hidden="true">Z</span><span>ZURFRK</span></a><p>Footwear concept showcase · Not an active store</p></div>
+          <nav aria-label="Footer navigation"><a href="#collection">Collection</a><a href="#features">Features</a><a href="#why">Why</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
           <a className="back-top" href="#home">Back to top ↑</a>
         </div>
       </footer>
