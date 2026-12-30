@@ -1,44 +1,22 @@
-import './globals.css'
-import type { ReactNode } from 'react'
-import { Inter } from 'next/font/google'
-import Header from '@/components/Header'
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import "./globals.css";
 
-const inter = Inter({ subsets: ['latin'] })
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
 
-export const metadata = {
-  title: "ZURFRK | Men's Shoes",
-  description: "Discover ZURFRK – premium men's footwear brand that blends style, comfort, and performance.",
-  keywords: ['ZURFRK', "men's shoes", 'premium footwear', 'fashion shoes', 'comfortable shoes', 'รองเท้าผู้ชาย', 'Next.js', 'React'],
+export const metadata: Metadata = {
+  metadataBase: siteUrl ? new URL(siteUrl) : undefined,
+  title: "ZURFRK — Step into Style",
+  description: "A footwear brand website concept. Explore a curated visual collection and a playful digital identity.",
   openGraph: {
-    title: "ZURFRK | Men's Shoes",
-    description: "Explore ZURFRK's collection of stylish and high-performance men's footwear. Crafted for comfort and designed for confidence.",
-    url: 'https://zurfrk-landing-page.vercel.app',
-    siteName: "ZURFRK Men's Shoes",
-    images: [
-      {
-        url: '/picture/og-image.webp',
-        width: 1200,
-        height: 524,
-        alt: "ZURFRK Men's Shoes Website",
-      },
-    ],
-    locale: 'en_US',
-    type: 'website',
+    title: "ZURFRK — Step into Style",
+    description: "A concept footwear showcase exploring movement, character and personal style.",
+    images: siteUrl ? [{ url: "/picture/hero-poster.webp", width: 1280, height: 720, alt: "The purple ZURFRK mascot outside the storefront" }] : undefined,
+    type: "website",
   },
-  icons: {
-    icon: '/picture/favicon.ico',
-    shortcut: '/pictures/favicon.ico',
-    apple: '/picture/favicon.ico',
-  },
-}
+  icons: { icon: "/picture/favicon.ico" },
+};
 
 export default function RootLayout({ children }: { children: ReactNode }) {
-  return (
-    <html lang="en" className="!scroll-smooth">
-      <body className={inter.className}>
-        <Header />
-        <main>{children}</main>
-      </body>
-    </html>
-  )
+  return <html lang="en"><body>{children}</body></html>;
 }
